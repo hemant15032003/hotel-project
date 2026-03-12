@@ -1,0 +1,56 @@
+﻿
+> hotel-frontend@0.1.0 start
+> react-scripts start
+
+node.exe : (node:8056) 
+[DEP_WEBPACK_DEV_SERVER
+_ON_AFTER_SETUP_MIDDLEW
+ARE] 
+DeprecationWarning: 'on
+AfterSetupMiddleware' 
+option is deprecated. 
+Please use the 
+'setupMiddlewares' 
+option.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ((node:8056) [   
+ DE...ewares' optio    
+n.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+(Use `node 
+--trace-deprecation 
+...` to show where the 
+warning was created)
+(node:8056) [DEP_WEBPAC
+K_DEV_SERVER_ON_BEFORE_
+SETUP_MIDDLEWARE] 
+DeprecationWarning: 'on
+BeforeSetupMiddleware' 
+option is deprecated. 
+Please use the 
+'setupMiddlewares' 
+option.
+Starting the development server...
+
+Failed to compile.
+
+Module not found: Error: Can't resolve './App' in 'D:\VS\hotel\hotel-frontend\src'
+[1m[31mERROR[39m[22m in [1m./src/index.js[39m[22m [1m[32m7:0-24[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve './App' in 'D:\VS\hotel\hotel-frontend\src'[39m[22m
+
+webpack compiled with [1m[31m1 error[39m[22m

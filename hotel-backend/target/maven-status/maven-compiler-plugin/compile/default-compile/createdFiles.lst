@@ -1,0 +1,6 @@
+com\hotel\controller\HotelController.class
+com\hotel\service\HotelService.class
+com\hotel\config\AppConfig.class
+com\hotel\repository\HotelRepository.class
+com\hotel\model\Hotel.class
+com\hotel\HotelApplication.class
